@@ -1,0 +1,11 @@
+REST API
+/endpoints->JWT
+/users ->db Users-return
+Over-Fetching
+name, email
+//UnderFetching
+
+GraphQL ->Query
+
+Query. getRecords
+Mutation Update/Create/Delete

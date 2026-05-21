@@ -1,0 +1,22 @@
+query getAllUsers{
+  	users{
+    id,name,email,city
+  }
+}
+
+query getAllUsers{
+  	users{
+    id,name
+  }
+}
+query getUserById{
+  userById(id:"2"){
+    id,name,email
+  }
+}
+
+query getUserById($id:ID!){
+userById(id:$id){
+    id,name,email
+  }
+}
